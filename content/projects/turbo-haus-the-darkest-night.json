@@ -4,7 +4,7 @@
   "blocks": [
     {
       "type": "text",
-      "html": "<p>w/</p><p><a href=\"https://www.facebook.com/TheBlockUniverseTheory?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">The Block Universe Theory</a></p><p><a href=\"https://www.facebook.com/fleshshrine?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">Flesh Shrine</a></p><p><a href=\"https://www.facebook.com/ignominydeathQC?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">Ignominy</a></p><p><a href=\"https://www.facebook.com/MessoraBand?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">Messora</a></p>"
+      "html": "<p>Avec / with</p><p><a href=\"https://www.facebook.com/TheBlockUniverseTheory\" target=\"_blank\" rel=\"noopener\">The Block Universe Theory</a></p><p><a href=\"https://www.facebook.com/fleshshrine\" target=\"_blank\" rel=\"noopener\">Flesh Shrine</a></p><p><a href=\"https://www.facebook.com/ignominydeathQC\" target=\"_blank\" rel=\"noopener\">Ignominy</a></p><p><a href=\"https://www.facebook.com/MessoraBand\" target=\"_blank\" rel=\"noopener\">Messora</a></p>"
     },
     {
       "type": "gallery",
@@ -31,5 +31,6 @@
   ],
   "category": "raves",
   "order": 4,
-  "cover": "turbo-haus-the-darkest-night/cover.jpg"
+  "cover": "turbo-haus-the-darkest-night/cover.jpg",
+  "description_en": "Straight to hell with Québec's underground metal scene at Montréal's famous Turbo Haüs bar. Don't forget not to put your drinks on the amps."
 }

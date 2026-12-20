@@ -1,6 +1,6 @@
 {
   "title": "Disorderly Youth",
-  "description": "Pictures from young life.",
+  "description": "Photos de jeunesse.",
   "blocks": [
     {
       "type": "gallery",
@@ -33,5 +33,6 @@
   ],
   "category": "raves",
   "order": 20,
-  "cover": "street-life/cover.jpg"
+  "cover": "street-life/cover.jpg",
+  "description_en": "Pictures from young life."
 }

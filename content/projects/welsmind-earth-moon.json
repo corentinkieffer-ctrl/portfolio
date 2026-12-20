@@ -1,6 +1,6 @@
 {
   "title": "Music for Life",
-  "description": "Album and EP covers.",
+  "description": "Pochettes d'albums et d'EP.",
   "blocks": [
     {
       "type": "gallery",
@@ -30,5 +30,6 @@
   ],
   "category": "raves",
   "order": 19,
-  "cover": "welsmind-earth-moon/cover.jpg"
+  "cover": "welsmind-earth-moon/cover.jpg",
+  "description_en": "Album and EP covers."
 }

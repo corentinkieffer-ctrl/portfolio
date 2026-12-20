@@ -9,10 +9,11 @@
     },
     {
       "type": "text",
-      "html": "<p>Broke des Heretik System, nous livre sa vision de la musique, du mouvement free party et de la France d'aujourd'hui.</p><p><br>Broke from French crew Heretik System, give us his vision about music, free party movement and France's political situation.</p><p>Subtitle available in English.</p><p>Image - Maxime Croyal</p><p>Son - Jules Wallet</p><p>Production/Montage - Corentin Kieffer</p></p>\n</p>\n\n              \n              \n              \n              \n          </p>"
+      "html": "<p>Broke, du Heretik System, nous livre sa vision de la musique, du mouvement free party et de la France d'aujourd'hui.</p><p lang=\"en\" class=\"en\">Broke, from French crew Heretik System, gives us his vision of music, the free party movement and France's political situation.</p><p>Sous-titres disponibles en anglais.</p><p lang=\"en\" class=\"en\">Subtitles available in English.</p><p>Image : Maxime Croyal<br>Son : Jules Wallet<br>Production et montage : Corentin Kieffer</p><p lang=\"en\" class=\"en\">Camera: Maxime Croyal<br>Sound: Jules Wallet<br>Production and editing: Corentin Kieffer</p>"
     }
   ],
   "category": "raves",
   "order": 15,
-  "cover": "interview-heretik-system/cover.jpg"
+  "cover": "interview-heretik-system/cover.jpg",
+  "description_en": "Interview with Broke (Heretik System)."
 }

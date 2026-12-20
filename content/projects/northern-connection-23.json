@@ -1,10 +1,10 @@
 {
   "title": "Northern Connection 23",
-  "description": "Seconde édition de la réunion des sound systems du Québec et d'Ontario pour une fin de semaine  en Zone d'Autonomie Temporaire.",
+  "description": "Seconde édition de la réunion des sound systems du Québec et d'Ontario pour une fin de semaine en Zone d'Autonomie Temporaire.",
   "blocks": [
     {
       "type": "text",
-      "html": "<p>Summer 2023, somewhere in QC, Canada.</p><p>-= 51force / Abitek Soundsystem / Dutch Cowboy's sound system / <a href=\"https://www.instagram.com/khaos.techniks/\" target=\"_blank\" rel=\"noopener\">Khaos Techniks</a> / TTK =-</p>"
+      "html": "<p>Été 2023, quelque part au Québec, Canada.</p><p lang=\"en\" class=\"en\">Summer 2023, somewhere in QC, Canada.</p><p>-= 51force / Abitek Soundsystem / Dutch Cowboy's sound system / <a href=\"https://www.instagram.com/khaos.techniks/\" target=\"_blank\" rel=\"noopener\">Khaos Techniks</a> / TTK =-</p>"
     },
     {
       "type": "gallery",
@@ -58,5 +58,6 @@
   ],
   "category": "raves",
   "order": 3,
-  "cover": "northern-connection-23/cover.jpg"
+  "cover": "northern-connection-23/cover.jpg",
+  "description_en": "Second edition of the gathering of Québec and Ontario sound systems for a weekend in a Temporary Autonomous Zone."
 }

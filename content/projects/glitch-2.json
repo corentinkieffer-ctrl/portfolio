@@ -1,6 +1,6 @@
 {
   "title": "Glitch Figure",
-  "description": "Some graphics experiments.",
+  "description": "Quelques expérimentations graphiques.",
   "blocks": [
     {
       "type": "gallery",
@@ -18,5 +18,6 @@
   ],
   "category": "raves",
   "order": 16,
-  "cover": "glitch-2/cover.jpg"
+  "cover": "glitch-2/cover.jpg",
+  "description_en": "Some graphics experiments."
 }

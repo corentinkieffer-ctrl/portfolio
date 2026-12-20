@@ -1,10 +1,10 @@
 {
   "title": "We are in the Matrix",
-  "description": "Photographic research.",
+  "description": "Recherche photographique.",
   "blocks": [
     {
       "type": "text",
-      "html": "<p>Expérimentation et manipulations de photos avec des effets de Glitch, Pixel Sorting et Pixel Bending.</p>"
+      "html": "<p>Expérimentations et manipulations de photos avec des effets de Glitch, Pixel Sorting et Pixel Bending.</p><p lang=\"en\" class=\"en\">Photo experiments and manipulations using Glitch, Pixel Sorting and Pixel Bending effects.</p>"
     },
     {
       "type": "image",
@@ -33,5 +33,6 @@
   ],
   "category": "raves",
   "order": 13,
-  "cover": "we-are-in-the-matrix/cover.jpg"
+  "cover": "we-are-in-the-matrix/cover.jpg",
+  "description_en": "Photographic research."
 }

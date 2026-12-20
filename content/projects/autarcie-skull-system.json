@@ -9,7 +9,7 @@
     },
     {
       "type": "text",
-      "html": "<p>Clip musical pour Autarcie, compositeur d'une musique techno entre les Bloody Beetroots et Crystal Castles. Influencé par le mouvement free party initié par les Spiral Tribe, le clip du morceau Skull System se veut engagé contre l'industrie de la viande. Dans un monde en ruine, les hommes cherchent leur destin sans savoir qu'il n'est pas différent des cochons menés à l'abattoir.</p><p>Réalisation et montage par Kaourantin Le Breton</p><p>Images par Kaourantin Le Breton, Maxime Croyal, Gwen Ballu et Martin Pierret<br></p>"
+      "html": "<p>Clip musical pour Autarcie, compositeur d'une musique techno entre les Bloody Beetroots et Crystal Castles. Influencé par le mouvement free party initié par les Spiral Tribe, le clip du morceau Skull System se veut engagé contre l'industrie de la viande. Dans un monde en ruine, les hommes cherchent leur destin sans savoir qu'il n'est pas différent des cochons menés à l'abattoir.</p><p lang=\"en\" class=\"en\">Music video for Autarcie, a composer whose techno sits somewhere between The Bloody Beetroots and Crystal Castles. Influenced by the free party movement started by Spiral Tribe, the video for Skull System takes a stand against the meat industry. In a world in ruins, humans search for their destiny without knowing it is no different from that of pigs led to the slaughterhouse.</p><p>Réalisation et montage : Kaourantin Le Breton<br>Images : Kaourantin Le Breton, Maxime Croyal, Gwen Ballu et Martin Pierret</p><p lang=\"en\" class=\"en\">Directed and edited by Kaourantin Le Breton<br>Footage by Kaourantin Le Breton, Maxime Croyal, Gwen Ballu and Martin Pierret</p>"
     },
     {
       "type": "image",
@@ -34,5 +34,6 @@
   ],
   "category": "raves",
   "order": 12,
-  "cover": "autarcie-skull-system/cover.jpg"
+  "cover": "autarcie-skull-system/cover.jpg",
+  "description_en": "A furious music video for Autarcie's wild techno."
 }

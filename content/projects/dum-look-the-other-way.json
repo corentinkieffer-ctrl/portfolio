@@ -1,6 +1,6 @@
 {
   "title": "DuM - Look The Other Way",
-  "description": "Epileptic music video for trance artist DuM (T.Lesco.P Sound System)",
+  "description": "Clip épileptique pour l'artiste trance DuM (T.Lesco.P Sound System).",
   "blocks": [
     {
       "type": "video",
@@ -9,10 +9,11 @@
     },
     {
       "type": "text",
-      "html": "<p>BE CAREFUL, EPILEPTIC CONTENT</p><p>Nouveau clip trance pour Dum du sound system breton TlescoP qui fête ses 20 ans cette année. Extrait d'un live de video mapping du crew <a href=\"https://www.instagram.com/wird_crow/\" target=\"_blank\" rel=\"noopener\">Wird Crow</a>.</p><p>New trance music video for Dum from Breton sound system TlescoP celebrating its 20th anniversary this year. Extract from a video mapping live of the crew <a href=\"https://www.instagram.com/wird_crow/\" target=\"_blank\" rel=\"noopener\">Wird Crow</a>.</p><p>--</p><p>Visuals by Kaourantin Le Breton</p><p><a href=\"https://www.instagram.com/kaourantin.vj/\" target=\"_blank\">instagram.com/kaourantin.vj</a><br></p><p><a href=\"https://www.instagram.com/wird_crow/\" target=\"_blank\" rel=\"noopener\">Wird Crow</a></p><p><a href=\"https://www.facebook.com/WirdCrow/\" target=\"_blank\">facebook.com/WirdCrow</a></p><p>DuM - Look The Other Way<br>Facebook: <a href=\"http://www.facebook.com/DuM.live/\" target=\"_blank\">facebook.com/DuM.live/</a><br>Soundcloud: @dum-tlescop</p><p>Buy DuM on Beatport : http://bit.ly/DuM-Beatport<br>Listen DuM on Spotify: http://bit.ly/DuM-Spotify</p></p>\n</p>\n\n              \n              \n              \n              \n          </p>"
+      "html": "<p>ATTENTION, CONTENU ÉPILEPTIQUE</p><p lang=\"en\" class=\"en\">BE CAREFUL, EPILEPTIC CONTENT</p><p>Nouveau clip trance pour DuM du sound system breton TlescoP qui fête ses 20 ans cette année. Extrait d'un live de video mapping du crew <a href=\"https://www.instagram.com/wird_crow/\" target=\"_blank\" rel=\"noopener\">Wird Crow</a>.</p><p lang=\"en\" class=\"en\">New trance music video for DuM from Breton sound system TlescoP, celebrating its 20th anniversary this year. Extract from a video mapping live by the <a href=\"https://www.instagram.com/wird_crow/\" target=\"_blank\" rel=\"noopener\">Wird Crow</a> crew.</p><p>--</p><p>Visuels / Visuals : Kaourantin Le Breton<br><a href=\"https://www.instagram.com/kaourantin.vj/\" target=\"_blank\" rel=\"noopener\">instagram.com/kaourantin.vj</a></p><p><a href=\"https://www.instagram.com/wird_crow/\" target=\"_blank\" rel=\"noopener\">Wird Crow</a><br><a href=\"https://www.facebook.com/WirdCrow/\" target=\"_blank\" rel=\"noopener\">facebook.com/WirdCrow</a></p><p>DuM - Look The Other Way<br>Facebook : <a href=\"https://www.facebook.com/DuM.live/\" target=\"_blank\" rel=\"noopener\">facebook.com/DuM.live</a><br>Soundcloud : @dum-tlescop</p><p>Acheter DuM sur <a href=\"http://bit.ly/DuM-Beatport\" target=\"_blank\" rel=\"noopener\">Beatport</a> · Écouter DuM sur <a href=\"http://bit.ly/DuM-Spotify\" target=\"_blank\" rel=\"noopener\">Spotify</a></p><p lang=\"en\" class=\"en\">Buy DuM on <a href=\"http://bit.ly/DuM-Beatport\" target=\"_blank\" rel=\"noopener\">Beatport</a> · Listen to DuM on <a href=\"http://bit.ly/DuM-Spotify\" target=\"_blank\" rel=\"noopener\">Spotify</a></p>"
     }
   ],
   "category": "raves",
   "order": 10,
-  "cover": "dum-look-the-other-way/cover.jpg"
+  "cover": "dum-look-the-other-way/cover.jpg",
+  "description_en": "Epileptic music video for trance artist DuM (T.Lesco.P Sound System)."
 }

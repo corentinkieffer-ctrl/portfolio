@@ -60,6 +60,11 @@ h1,h2,h3{font-weight:500;line-height:1.2;margin:0}
 .project-head{max-width:760px;margin:12px 0 36px}
 .project-head h1{font-size:clamp(30px,4vw,46px);text-transform:uppercase;letter-spacing:.03em;font-weight:600}
 .lede{color:#555;font-size:19px;margin:14px 0 0}
+.lede.en{color:var(--muted);font-size:17px;margin-top:6px}
+.cover-text p.en{color:rgba(255,255,255,.72);font-size:13px;margin-top:6px}
+.prose p.q{margin-bottom:.4em}
+.prose p.q.en{margin-top:-.2em}
+.btn .en{color:inherit;opacity:.7}
 .prose{max-width:720px;margin:0 0 32px}
 .prose p{margin:0 0 1em}
 .prose a{text-underline-offset:3px;text-decoration-thickness:1px}

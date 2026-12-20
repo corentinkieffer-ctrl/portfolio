@@ -8,19 +8,20 @@
     },
     {
       "type": "text",
-      "html": "<p>La fine couche de glace craque de tout bord, le vent siffle avec violence. Déjà huit heures que Romain Delahaye, alias Molécule, et le réalisateur Vincent Bonnemazou traversent en traîneau les paysages de nacre s’effaçant dans le brouillard et la nuit. Le village Tiniteqilaaq au Groenland n’est qu’à quelques centaines de mètres, mais le poids du matériel en tout genre des deux artistes entraîne le cortège vers l’eau sirupeuse du Grand Nord. Le profond soulagement éprouvé par les voyageurs en arrivant finalement dans le village est refroidi par les hurlements de quelque 300 chiens et l’absence étrange de présence humaine. Une cabane de quelques pièces, sans eau ni réseau, servira de studio et de logement pour le mois à venir. Romain évoque sans tabou la rudesse du pays et le sentiment d’insécurité : “Au bout d’une semaine, on s’est regardé en se disant : ‘Mais qu’est-ce qu’on fout là ?’.”</p>"
+      "html": "<p>La fine couche de glace craque de tout bord, le vent siffle avec violence. Déjà huit heures que Romain Delahaye, alias Molécule, et le réalisateur Vincent Bonnemazou traversent en traîneau les paysages de nacre s’effaçant dans le brouillard et la nuit. Le village Tiniteqilaaq au Groenland n’est qu’à quelques centaines de mètres, mais le poids du matériel en tout genre des deux artistes entraîne le cortège vers l’eau sirupeuse du Grand Nord. Le profond soulagement éprouvé par les voyageurs en arrivant finalement dans le village est refroidi par les hurlements de quelque 300 chiens et l’absence étrange de présence humaine. Une cabane de quelques pièces, sans eau ni réseau, servira de studio et de logement pour le mois à venir. Romain évoque sans tabou la rudesse du pays et le sentiment d’insécurité : “Au bout d’une semaine, on s’est regardé en se disant : ‘Mais qu’est-ce qu’on fout là ?’.”</p><p lang=\"en\" class=\"en\">The thin layer of ice cracks on all sides, the wind whistles violently. For eight hours already, Romain Delahaye, aka Molécule, and filmmaker Vincent Bonnemazou have been crossing by sled the pearly landscapes fading into fog and night. The village of Tiniteqilaaq in Greenland is only a few hundred metres away, but the weight of the two artists' gear drags the convoy toward the syrupy water of the Far North. The deep relief the travellers feel on finally reaching the village is chilled by the howling of some 300 dogs and the strange absence of any human presence. A cabin of a few rooms, with no running water or network, will serve as studio and lodging for the coming month. Romain speaks openly about the harshness of the land and the feeling of insecurity: “After a week, we looked at each other and said: ‘What the hell are we doing here?’.”</p>"
     },
     {
       "type": "text",
-      "html": "<p>Cet article est paru dans le magazine Tsugi - N°109</p>"
+      "html": "<p>Cet article est paru dans le magazine Tsugi - N°109</p><p lang=\"en\" class=\"en\">This article was published in Tsugi magazine, issue 109.</p>"
     },
     {
       "type": "button",
       "url": "https://www.tsugi.fr/ecoute-rencontre-molecule-grand-blanc/",
-      "label": "Lire la suite sur Tsugi"
+      "label": "Lire la suite sur Tsugi / Read more (FR)"
     }
   ],
   "category": "travels",
   "order": 4,
-  "cover": "interview-molecule/cover.jpg"
+  "cover": "interview-molecule/cover.jpg",
+  "description_en": "In the white Arctic desert, Molécule confronted higher forces to compose an album in situ, guided by personal exploration and driven by radicalism."
 }

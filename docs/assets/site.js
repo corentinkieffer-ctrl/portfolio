@@ -41,7 +41,7 @@
       var btn = form.querySelector('button');
       btn.disabled = true;
       status.className = 'form-status';
-      status.textContent = 'Envoi en cours…';
+      status.textContent = 'Envoi en cours… / Sending…';
       fetch(form.action, {method: 'POST', headers: {'Accept': 'application/json'}, body: new FormData(form)})
         .then(function (r) { return r.json(); })
         .then(function (data) {

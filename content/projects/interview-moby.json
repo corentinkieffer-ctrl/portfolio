@@ -8,15 +8,16 @@
     },
     {
       "type": "text",
-      "html": "<p>Cet article est originellement paru dans le journal Libération.<br></p>"
+      "html": "<p>Cet article est originellement paru dans le journal Libération.</p><p lang=\"en\" class=\"en\">This article was originally published in the French newspaper Libération.</p>"
     },
     {
       "type": "button",
       "url": "https://next.liberation.fr/musique/2018/04/06/moby-l-homme-est-en-train-de-creer-son-enfer_1641613",
-      "label": "Lire la suite sur Libération"
+      "label": "Lire la suite sur Libération / Read more (FR)"
     }
   ],
   "category": "raves",
   "order": 7,
-  "cover": "interview-moby/cover.jpg"
+  "cover": "interview-moby/cover.jpg",
+  "description_en": "Worried about humanity's future, the American artist chose a painting by Matthew Grabelsky for the cover of his 15th album. He tells us about his anxieties as a vegan activist."
 }

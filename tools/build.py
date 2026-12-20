@@ -276,7 +276,7 @@ def page(path, title, body, active="", description="", og_image=""):
 {body}
 </main>
 </div>
-<footer class="site-footer"><a href="#" class="back-top">↑ Back to top</a><span>© {site['since']}–{year} {esc(AUTHOR)} · Tous droits réservés / All rights reserved · <a href="/legal">Mentions légales &amp; copyright</a></span></footer>
+<footer class="site-footer"><a href="#" class="back-top">↑ Back to top</a><span>© {site['since']}–{year} {esc(AUTHOR)} · Tous droits réservés / All rights reserved · <a href="/legal">Mentions légales &amp; copyright / Legal notice</a></span></footer>
 </body>
 </html>
 """
@@ -299,7 +299,7 @@ def covers(category):
     for i, p in enumerate(items):
         cards.append(f"""<a class="cover" href="/{p['slug']}">
   <div class="cover-img">{img(p['cover'], '(max-width: 600px) 100vw, (max-width: 900px) 50vw, 560px', p['title'], eager=i < 2) if p.get('cover') else ''}</div>
-  <div class="cover-text"><h2>{esc(p['title'])}</h2><p>{esc(p['description'])}</p></div>
+  <div class="cover-text"><h2>{esc(p['title'])}</h2><p>{esc(p['description'])}</p>{f'<p class="en" lang="en">{esc(p["description_en"])}</p>' if p.get("description_en") else ''}</div>
 </a>""")
     return '<section class="covers">' + "\n".join(cards) + "</section>"
 
@@ -308,7 +308,7 @@ def print_card(pr):
     return f"""<article class="print">
   <a href="{pr['url']}" target="_blank" rel="noopener" class="print-img">{img(pr['image'], '(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 400px', pr['title'])}</a>
   <h3>{esc(pr['title'])}</h3><p class="place">{esc(pr['place'])}</p>
-  <a class="btn" href="{pr['url']}" target="_blank" rel="noopener">Commander un tirage <span aria-hidden="true">↗</span></a>
+  <a class="btn" href="{pr['url']}" target="_blank" rel="noopener">Commander un tirage <span class="en">/ Order a print</span> <span aria-hidden="true">↗</span></a>
 </article>"""
 
 
@@ -385,7 +385,9 @@ def link_collectives(text):
 
 def project_page(p):
     parts = [f'<header class="project-head"><h1>{esc(p["title"])}</h1>'
-             f'<p class="lede">{link_collectives(esc(p["description"]))}</p></header>']
+             f'<p class="lede">{link_collectives(esc(p["description"]))}</p>'
+             + (f'<p class="lede en" lang="en">{link_collectives(esc(p["description_en"]))}</p>' if p.get("description_en") else "")
+             + '</header>']
     first_img = True
     for b in p["blocks"]:
         t = b["type"]
@@ -421,7 +423,7 @@ def about_page():
     key = site.get("contact_form_key", "")
     if not key:
         warnings.append("Formulaire de contact inactif : renseigne \"contact_form_key\" (Web3Forms) dans content/site.json")
-    status = "" if key else "Le formulaire sera actif très bientôt. En attendant, écrivez-moi sur Instagram."
+    status = "" if key else "Le formulaire sera actif très bientôt. En attendant, écrivez-moi sur Instagram. / The form will be live very soon. Meanwhile, message me on Instagram."
     body = f"""<section class="about">
   <figure>{img(a['photo'], '(max-width: 1000px) 100vw, 440px', 'Portrait de ' + AUTHOR, eager=True)}<figcaption>{a['photo_credit']}</figcaption></figure>
   <div class="prose">{a['html']}
@@ -525,7 +527,7 @@ def main():
     shop_page()
     about_page()
     legal_page()
-    page("/404", "Page introuvable", '<div class="notfound"><h1>404</h1><p>Cette page n\'existe pas (ou plus).</p><p><a class="btn" href="/">Retour à l\'accueil</a></p></div>')
+    page("/404", "Page introuvable", '<div class="notfound"><h1>404</h1><p>Cette page n\'existe pas (ou plus).</p><p class="en" lang="en">This page doesn\'t exist (anymore).</p><p><a class="btn" href="/">Retour à l\'accueil / Back home</a></p></div>')
 
     # static files
     shutil.copytree(ASSETS, OUT / "assets", dirs_exist_ok=True, ignore=shutil.ignore_patterns("site.css"))

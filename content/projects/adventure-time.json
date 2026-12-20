@@ -1,6 +1,6 @@
 {
   "title": "Adventure Time",
-  "description": "Pictures from adventure times.",
+  "description": "Photos de moments d'aventure.",
   "blocks": [
     {
       "type": "gallery",
@@ -29,5 +29,6 @@
   ],
   "category": "travels",
   "order": 7,
-  "cover": "adventure-time/cover.jpg"
+  "cover": "adventure-time/cover.jpg",
+  "description_en": "Pictures from adventure times."
 }
