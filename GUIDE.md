@@ -104,7 +104,7 @@ Compte entre 1 et 24 h pour que le changement se propage. Retourne ensuite dans 
    ```json
    { "title": "Reykjavik", "place": "Islande", "url": "https://fineartamerica.com/featured/….html", "image": "_prints/reykjavik.jpg", "series": "ma-serie" }
    ```
-   Le champ `series` (facultatif) fait aussi apparaître le tirage en bas de la série correspondante, et ajoute le badge « Tirages » sur sa couverture.
+   Le champ `series` (facultatif) fait aussi apparaître le tirage en bas de la série correspondante, dans « Tirages disponibles ».
 
 Côté vente, il n'y a rien à gérer : Fine Art America encaisse, imprime, expédie et gère le service client. Tu reçois ta marge.
 

@@ -292,16 +292,12 @@ sitemap = []
 
 # ---------------------------------------------------------------- pages
 
-SERIES_WITH_PRINTS = {p["series"] for p in prints if p.get("series")}
-
-
 def covers(category):
     items = [p for p in projects if p["category"] == category]
     cards = []
     for i, p in enumerate(items):
-        badge = '<span class="badge">Tirages</span>' if p["slug"] in SERIES_WITH_PRINTS else ""
         cards.append(f"""<a class="cover" href="/{p['slug']}">
-  <div class="cover-img">{img(p['cover'], '(max-width: 600px) 100vw, (max-width: 900px) 50vw, 560px', p['title'], eager=i < 2) if p.get('cover') else ''}{badge}</div>
+  <div class="cover-img">{img(p['cover'], '(max-width: 600px) 100vw, (max-width: 900px) 50vw, 560px', p['title'], eager=i < 2) if p.get('cover') else ''}</div>
   <div class="cover-text"><h2>{esc(p['title'])}</h2><p>{esc(p['description'])}</p></div>
 </a>""")
     return '<section class="covers">' + "\n".join(cards) + "</section>"

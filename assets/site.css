@@ -54,7 +54,6 @@ h1,h2,h3{font-weight:500;line-height:1.2;margin:0}
 .cover-text p{margin:8px 0 0;font-size:15px;max-width:30ch;line-height:1.4}
 .cover:hover .cover-text,.cover:focus-visible .cover-text{opacity:1}
 .cover:hover img{transform:scale(1.03)}
-.badge{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.88);color:var(--ink);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px}
 @media (hover:none){.cover-text{opacity:1;background:linear-gradient(transparent 45%,rgba(0,0,0,.65));justify-content:flex-end;align-items:flex-start;text-align:left}.cover-text h2{font-size:20px}}
 
 /* project */
