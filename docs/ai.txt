@@ -1,0 +1,7 @@
+# Kaourantin Le Breton - no AI training / pas d'entraînement d'IA
+# https://kaourantinlebreton.com/legal
+User-Agent: *
+Disallow: /
+Disallow: *.webp
+Disallow: *.jpg
+Disallow: *.png

@@ -1,0 +1,54 @@
+{
+  "title": "Montréal Lovely Tekno",
+  "description": "L'underground électro montréalais fait résonner les vieux rades en ville en attendant la fin de l'hiver.",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<p>C'était des nuits où les rues de Montréal pulsaient au rythme des basses électroniques, une Nuit où les âmes se retrouvent pour un voyage sonique au cœur de la tekno qui anime la métropole québécoise.</p><p>Dès l'entrée dans le repère underground, une chapelle industrielle de beats mécaniques et de néons déchaînés, j'ai été happé par l'énergie pulsante des foules éclatées. Les DJs, ces sorciers modernes, distillaient des séquences hypnotiques qui fusionnaient avec les pulsations à la transpiration ambiante. La chaleur électrique était palpable, chaque battement résonnait comme une déclaration de liberté sonore.</p><p>Les danseurs, essaim synchronisé, ondulaient dans une transe collective, leurs mouvements énergiques éclairés par des feux multicolores. Les murs goutent la musique, les corps s'entremêlent dans une chorégraphie chaotique mais parfaitement synchronisée, une danse tribale moderne. A travers des strates sonores inexplorées, les kicks percutants résonnaient comme des coups de tonnerre, et les nappes éthérées enveloppaient l'espace, un cocon sensoriel spatial où le temps n'est plus temps.</p><p>Les pauses cigarette devenaient des intermissions spirituelles, où l'on pouvait sentir l'électricité ambiante infuser dans chaque bouffée de fumée.</p><p>Alors que la nuit évoluait, les battements se sont intensifiés, et les corps fatigués mais insatiables ne cessent de bouger. La ligne entre la réalité et le rêve s'est estompée, créant un univers parallèle où seuls les rythmes exultaient pour célébrer la vie dans une communion musicale frénétique.</p><p>Empreinte indélébile sur chaque amant de la musique électronique qui ose s'aventurer dans ses profondeurs nocturnes.</p>"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "montreal-underground-tekno/001.jpg",
+        "montreal-underground-tekno/002.jpg",
+        "montreal-underground-tekno/003.jpg",
+        "montreal-underground-tekno/004.jpg",
+        "montreal-underground-tekno/005.jpg",
+        "montreal-underground-tekno/006.jpg",
+        "montreal-underground-tekno/007.jpg",
+        "montreal-underground-tekno/008.jpg",
+        "montreal-underground-tekno/009.jpg",
+        "montreal-underground-tekno/010.jpg",
+        "montreal-underground-tekno/011.jpg",
+        "montreal-underground-tekno/012.jpg",
+        "montreal-underground-tekno/013.jpg",
+        "montreal-underground-tekno/014.jpg",
+        "montreal-underground-tekno/015.jpg",
+        "montreal-underground-tekno/016.jpg",
+        "montreal-underground-tekno/017.jpg",
+        "montreal-underground-tekno/018.jpg",
+        "montreal-underground-tekno/019.jpg",
+        "montreal-underground-tekno/020.jpg",
+        "montreal-underground-tekno/021.jpg",
+        "montreal-underground-tekno/022.jpg",
+        "montreal-underground-tekno/023.jpg",
+        "montreal-underground-tekno/024.jpg",
+        "montreal-underground-tekno/025.jpg",
+        "montreal-underground-tekno/026.jpg",
+        "montreal-underground-tekno/027.jpg",
+        "montreal-underground-tekno/028.jpg",
+        "montreal-underground-tekno/029.jpg",
+        "montreal-underground-tekno/030.jpg",
+        "montreal-underground-tekno/031.jpg",
+        "montreal-underground-tekno/032.jpg",
+        "montreal-underground-tekno/033.jpg",
+        "montreal-underground-tekno/034.jpg",
+        "montreal-underground-tekno/035.jpg",
+        "montreal-underground-tekno/036.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 0,
+  "cover": "montreal-underground-tekno/cover.jpg"
+}

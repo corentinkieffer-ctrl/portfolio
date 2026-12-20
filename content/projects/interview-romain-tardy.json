@@ -1,0 +1,21 @@
+{
+  "title": "Interview - Romain Tardy",
+  "description": "Interview de l'artiste Romain Tardy, fondateur du label Anti VJ.",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "interview-romain-tardy/001.jpg"
+    },
+    {
+      "type": "text",
+      "html": "<p><p><a href=\"http://www.romaintardy.com/About-Romain-Tardy\" target=\"_blank\">Romain Tardy</a> est un artiste versé dans les installations numériques. Maitre incontesté du mapping en Europe, il a cofondé le label <a href=\"http://antivj.com/\" target=\"_blank\">Anti VJ</a>. Il est venu à Rennes, avec <a href=\"http://theabsolutcompanycreation.com/\" target=\"_blank\">The Absolut Company Creation</a> pour présenter sa dernière <a href=\"http://www.romaintardy.com/OX-FR\" target=\"_blank\">installation OX</a> à l'<a href=\"http://www.ubu-rennes.com/\" target=\"_blank\">Ubu</a>.</p><p>Comment tu es arrivé dans le Vjing ?</p><p><br>J’ai commencé aux Beaux Arts, c’était une façon pour moi de sortir du contexte scolaire,<br>d’expérimenter, de créer visuellement. Ça s’est présenté un peu par hasard, en rencontrant<br>des gens qui organisaient des soirées. Je me callais sur les DJs, c’est comme ça que j’ai<br>mis le pied à l’étrier. Au bout de quelques années, j’ai eu envie de m’extraire de ce contexte<br>de club, et aujourd’hui je ne fais plus de Vjing, c’est plutôt des installations avec du mapping.</p><p><br>Tu dissocies Vjing et mapping ?</p><p><br>Pour moi, ça n’a pas grand chose à voir en fait. Il y a beaucoup de gens qui font du mapping<br>qui sont issus du Vjing. Mais le Vjing, c’est quelque chose qui est fondamentalement attaché<br>au club ou aux festivals de musiques électroniques. Le mapping, c’est juste un outil, que tu<br>peux utiliser en scénographie de festival, mais surtout pour des installations artistiques. Il y a<br>des points techniques qui se rejoignent mais la finalité n’est pas la même.</p><p><br>Tu veux amener le mapping sur le terrain de l’art ?</p><p><br>Oui voilà, je fais davantage dans les installations artistiques. Mais ce projet OX ramène à<br>quelque chose proche du Vjing, c’est une structure qui a été développé pour les clubs, je<br>reviens à mes racines, mais avec une proposition qui tourne autour d’une forme d’autonomie<br>de l’installation. Des algorithmes gèrent la diffusion des visuels via la musique et viennent un<br>peu remplacer un Vj.</p><p><br>Tu utilises quoi comme softs ? Tu codes un peu ?</p><p><br>Alors justement, moi je suis pas développeur, mais je travaille avec eux, dont un est<br>spécialisé dans l’analyse audio. Et du coup on a créé spécialement le logiciel qu’on utilise.<br>Je suis plus dans la position d’un réalisateur qui coordonne les différents corps de métiers<br>pour parvenir à l’image recherché.</p><p><br>Tu participes un peu à la formation des techniques Vjing/mapping ?</p><p><br>Complètement, ça m’intéresse beaucoup de transmettre ce que j’ai pu découvrir, étudier,<br>comprendre. Je fais des workshops avec des étudiants par exemple. Des conférences<br>également, pour ouvrir sur d’autres questions, relier à des théories de l’histoire de l’art. J’ai<br>cette idée de confronter ma vision avec celle d’autres personnes.</p><p><br>Qu’est-ce qui t’inspire ? Comment tu vois ton travail ?</p><p><br>La plupart de mes inspirations ne viennent pas du milieu des arts numériques. Je suis<br>beaucoup plus inspiré par la danse contemporaine et le spectacle vivant. Je pense que mes<br>installations en mapping sont une forme un peu hybride. Le public est à l’intérieur des<br>installations, il les fait vivre un peu d’une certaine façon. Je pense que l’interaction est un<br>outil comme un autre. Je cherche l’émotion, ce n’est pas toujours quelque chose que tu vois<br>immédiatement. Il y a une évolution, des sensations.</p></p>"
+    },
+    {
+      "type": "image",
+      "src": "interview-romain-tardy/002.jpg"
+    }
+  ],
+  "category": "raves",
+  "order": 18,
+  "cover": "interview-romain-tardy/cover.jpg"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Music for Life",
+  "description": "Album and EP covers.",
+  "blocks": [
+    {
+      "type": "gallery",
+      "images": [
+        "welsmind-earth-moon/001.jpg",
+        "welsmind-earth-moon/002.jpg",
+        "welsmind-earth-moon/003.png",
+        "welsmind-earth-moon/004.jpg",
+        "welsmind-earth-moon/005.jpg",
+        "welsmind-earth-moon/006.jpg",
+        "welsmind-earth-moon/007.jpg",
+        "welsmind-earth-moon/008.jpg",
+        "welsmind-earth-moon/009.jpg",
+        "welsmind-earth-moon/010.jpg",
+        "welsmind-earth-moon/011.jpg",
+        "welsmind-earth-moon/012.jpg",
+        "welsmind-earth-moon/013.jpg",
+        "welsmind-earth-moon/014.jpg",
+        "welsmind-earth-moon/015.jpg",
+        "welsmind-earth-moon/016.jpg",
+        "welsmind-earth-moon/017.jpg",
+        "welsmind-earth-moon/018.jpg",
+        "welsmind-earth-moon/019.jpg",
+        "welsmind-earth-moon/020.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 19,
+  "cover": "welsmind-earth-moon/cover.jpg"
+}

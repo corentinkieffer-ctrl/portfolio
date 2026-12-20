@@ -1,0 +1,37 @@
+{
+  "title": "Disorderly Youth",
+  "description": "Pictures from young life.",
+  "blocks": [
+    {
+      "type": "gallery",
+      "images": [
+        "street-life/001.jpg",
+        "street-life/002.jpg",
+        "street-life/003.jpg",
+        "street-life/004.jpg",
+        "street-life/005.jpg",
+        "street-life/006.jpg",
+        "street-life/007.jpg",
+        "street-life/008.jpg",
+        "street-life/009.jpg",
+        "street-life/010.jpg",
+        "street-life/011.jpg",
+        "street-life/012.jpg",
+        "street-life/013.jpg",
+        "street-life/014.jpg",
+        "street-life/015.jpg",
+        "street-life/016.jpg",
+        "street-life/017.jpg",
+        "street-life/018.jpg",
+        "street-life/019.jpg",
+        "street-life/020.jpg",
+        "street-life/021.jpg",
+        "street-life/022.jpg",
+        "street-life/023.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 20,
+  "cover": "street-life/cover.jpg"
+}

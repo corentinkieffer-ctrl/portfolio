@@ -1,0 +1,35 @@
+{
+  "title": "Turbo Haüs - The Darkest Night",
+  "description": "Direct to hell avec la scène métal underground du Québec au fameux bar montréalais Turbo Haüs. N'oubliez pas de ne pas poser vos verres sur les amplis.",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<p>w/</p><p><a href=\"https://www.facebook.com/TheBlockUniverseTheory?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">The Block Universe Theory</a></p><p><a href=\"https://www.facebook.com/fleshshrine?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">Flesh Shrine</a></p><p><a href=\"https://www.facebook.com/ignominydeathQC?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">Ignominy</a></p><p><a href=\"https://www.facebook.com/MessoraBand?__cft__%5B0%5D=AZUpOKHPQ-otM5uWj-DKwcq4pAHYcHqLO9jB2VT4F4mfuE0zBuaBrD_50TUZGnXAPBi0i4_m0O2IN7EKMhVoRSjGBAMUf_ozlip-X2SgCin5rHER6wSPo_t6X4-SiqsJjlR7fWUxRdzQTAMxL77GHd9ZqhjMxI2upe64N1FnUFy2chwTuiYDNpTMeKgEBSSCOuQ&amp;__tn__=-%5DK-R\">Messora</a></p>"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "turbo-haus-the-darkest-night/001.jpg",
+        "turbo-haus-the-darkest-night/002.jpg",
+        "turbo-haus-the-darkest-night/003.jpg",
+        "turbo-haus-the-darkest-night/004.jpg",
+        "turbo-haus-the-darkest-night/005.jpg",
+        "turbo-haus-the-darkest-night/006.jpg",
+        "turbo-haus-the-darkest-night/007.jpg",
+        "turbo-haus-the-darkest-night/008.jpg",
+        "turbo-haus-the-darkest-night/009.jpg",
+        "turbo-haus-the-darkest-night/010.jpg",
+        "turbo-haus-the-darkest-night/011.jpg",
+        "turbo-haus-the-darkest-night/012.jpg",
+        "turbo-haus-the-darkest-night/013.jpg",
+        "turbo-haus-the-darkest-night/014.jpg",
+        "turbo-haus-the-darkest-night/015.jpg",
+        "turbo-haus-the-darkest-night/016.jpg",
+        "turbo-haus-the-darkest-night/017.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 4,
+  "cover": "turbo-haus-the-darkest-night/cover.jpg"
+}

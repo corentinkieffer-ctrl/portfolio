@@ -1,0 +1,44 @@
+{
+  "title": "The Nordik Khaos I",
+  "description": "September 2023, free party coalition with Nordik Sound System and Khaos Techniks, somewhere in Québec, Canada.",
+  "blocks": [
+    {
+      "type": "gallery",
+      "images": [
+        "the-nordik-khaos/001.jpg",
+        "the-nordik-khaos/002.jpg",
+        "the-nordik-khaos/003.jpg",
+        "the-nordik-khaos/004.jpg",
+        "the-nordik-khaos/005.jpg",
+        "the-nordik-khaos/006.jpg",
+        "the-nordik-khaos/007.jpg",
+        "the-nordik-khaos/008.jpg",
+        "the-nordik-khaos/009.jpg",
+        "the-nordik-khaos/010.jpg",
+        "the-nordik-khaos/011.jpg",
+        "the-nordik-khaos/012.jpg",
+        "the-nordik-khaos/013.jpg",
+        "the-nordik-khaos/014.jpg",
+        "the-nordik-khaos/015.jpg",
+        "the-nordik-khaos/016.jpg",
+        "the-nordik-khaos/017.jpg",
+        "the-nordik-khaos/018.jpg",
+        "the-nordik-khaos/019.jpg",
+        "the-nordik-khaos/020.jpg",
+        "the-nordik-khaos/021.jpg",
+        "the-nordik-khaos/022.jpg",
+        "the-nordik-khaos/023.jpg",
+        "the-nordik-khaos/024.jpg",
+        "the-nordik-khaos/025.jpg",
+        "the-nordik-khaos/026.jpg",
+        "the-nordik-khaos/027.jpg",
+        "the-nordik-khaos/028.jpg",
+        "the-nordik-khaos/029.jpg",
+        "the-nordik-khaos/030.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 1,
+  "cover": "the-nordik-khaos/cover.jpg"
+}

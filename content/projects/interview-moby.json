@@ -1,0 +1,22 @@
+{
+  "title": "Interview - Moby",
+  "description": "Préoccupé par le futur de l’humanité, l’Américain a choisi un tableau de Matthew Grabelsky pour illustrer la pochette de son 15e album. Il nous raconte ses angoisses de militant végan.",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "interview-moby/001.png"
+    },
+    {
+      "type": "text",
+      "html": "<p>Cet article est originellement paru dans le journal Libération.<br></p>"
+    },
+    {
+      "type": "button",
+      "url": "https://next.liberation.fr/musique/2018/04/06/moby-l-homme-est-en-train-de-creer-son-enfer_1641613",
+      "label": "Lire la suite sur Libération"
+    }
+  ],
+  "category": "raves",
+  "order": 7,
+  "cover": "interview-moby/cover.jpg"
+}

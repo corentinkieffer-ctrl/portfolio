@@ -1,0 +1,18 @@
+{
+  "title": "DuM - Look The Other Way",
+  "description": "Epileptic music video for trance artist DuM (T.Lesco.P Sound System)",
+  "blocks": [
+    {
+      "type": "video",
+      "src": "https://www.youtube.com/embed/FG2yI5YAFXU",
+      "ratio": 56.25
+    },
+    {
+      "type": "text",
+      "html": "<p>BE CAREFUL, EPILEPTIC CONTENT</p><p>Nouveau clip trance pour Dum du sound system breton TlescoP qui fête ses 20 ans cette année. Extrait d'un live de video mapping du crew Wird Crow.</p><p>New trance music video for Dum from Breton sound system TlescoP celebrating its 20th anniversary this year. Extract from a video mapping live of the crew Wird Crow.</p><p>--</p><p>Visuals by Kaourantin Le Breton</p><p><a href=\"https://www.instagram.com/kaourantin_le_breton/\" target=\"_blank\">instagram.com/kaourantin_le_breton</a><br></p><p>Wird Crow</p><p><a href=\"https://www.facebook.com/WirdCrow/\" target=\"_blank\">facebook.com/WirdCrow</a></p><p>DuM - Look The Other Way<br>Facebook: <a href=\"http://www.facebook.com/DuM.live/\" target=\"_blank\">facebook.com/DuM.live/</a><br>Soundcloud: @dum-tlescop</p><p>Buy DuM on Beatport : http://bit.ly/DuM-Beatport<br>Listen DuM on Spotify: http://bit.ly/DuM-Spotify</p></p>\n</p>\n\n              \n              \n              \n              \n          </p>"
+    }
+  ],
+  "category": "raves",
+  "order": 10,
+  "cover": "dum-look-the-other-way/cover.jpg"
+}

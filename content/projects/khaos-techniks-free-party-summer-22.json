@@ -1,0 +1,44 @@
+{
+  "title": "Khaos Techniks - Free Party Summer 22",
+  "description": "Free party par le sound system Khaos Techniks au Québec. Tournez à gauche après le chemin de l'Arc-en-Ciel pour une nuit sous le signe du sourire et de la tekno.",
+  "blocks": [
+    {
+      "type": "gallery",
+      "images": [
+        "khaos-techniks-free-party-summer-22/001.jpg",
+        "khaos-techniks-free-party-summer-22/002.jpg",
+        "khaos-techniks-free-party-summer-22/003.jpg",
+        "khaos-techniks-free-party-summer-22/004.jpg",
+        "khaos-techniks-free-party-summer-22/005.jpg",
+        "khaos-techniks-free-party-summer-22/006.jpg",
+        "khaos-techniks-free-party-summer-22/007.jpg",
+        "khaos-techniks-free-party-summer-22/008.jpg",
+        "khaos-techniks-free-party-summer-22/009.jpg",
+        "khaos-techniks-free-party-summer-22/010.jpg",
+        "khaos-techniks-free-party-summer-22/011.jpg",
+        "khaos-techniks-free-party-summer-22/012.jpg",
+        "khaos-techniks-free-party-summer-22/013.jpg",
+        "khaos-techniks-free-party-summer-22/014.jpg",
+        "khaos-techniks-free-party-summer-22/015.jpg",
+        "khaos-techniks-free-party-summer-22/016.jpg",
+        "khaos-techniks-free-party-summer-22/017.jpg",
+        "khaos-techniks-free-party-summer-22/018.jpg",
+        "khaos-techniks-free-party-summer-22/019.jpg",
+        "khaos-techniks-free-party-summer-22/020.jpg",
+        "khaos-techniks-free-party-summer-22/021.jpg",
+        "khaos-techniks-free-party-summer-22/022.jpg",
+        "khaos-techniks-free-party-summer-22/023.jpg",
+        "khaos-techniks-free-party-summer-22/024.jpg",
+        "khaos-techniks-free-party-summer-22/025.jpg",
+        "khaos-techniks-free-party-summer-22/026.jpg",
+        "khaos-techniks-free-party-summer-22/027.jpg",
+        "khaos-techniks-free-party-summer-22/028.jpg",
+        "khaos-techniks-free-party-summer-22/029.jpg",
+        "khaos-techniks-free-party-summer-22/030.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 5,
+  "cover": "khaos-techniks-free-party-summer-22/cover.jpg"
+}

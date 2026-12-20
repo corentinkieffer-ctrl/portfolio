@@ -1,0 +1,26 @@
+{
+  "title": "Interview - The Mover",
+  "description": "Figure de la scène rave des origines, Marc Trauner vient de réactiver son alias The Mover après seize ans d’absence. Un périple puissant et inspiré qui fait le pont entre la techno et le hardcore.",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "the-mover/001.jpg"
+    },
+    {
+      "type": "text",
+      "html": "<p>Le nom de Marc Trauner évoque un temps que les moins de 20 ans ne peuvent pas connaître, où les sons électroniques de tous bords étaient regroupés sous une bannière commune, la rave. Le début des années 90 incarne (à tort ou à raison) une période d’extase, aujourd’hui fantasmée par tous les techno kids à la poursuite de cette étincelle qui embrasa les sens de leurs aînés. Une nouvelle forme de musique fracassante, des codes culturels à redéfinir, un désir de sédition… C’est toute une génération qui vrille, pieds dans la boue et tête dans la lune, suivie de près par les médias souvent incompréhensifs face à un mouvement qui prendra rapidement une allure considérable, jusqu’à incarner une révolution musicale. Comme le rock en son temps, diront les plus attentifs. Mais il aura fallu attendre que le mouvement, et les BPM, s’adoucissent pour obtenir l’estime des institutions. “Par contre, la rave n’a pas changé la société comme on l’espérait, regrette Marc, elle s’est juste déclinée en une multitude de courants musicaux fantastiques.”</p>"
+    },
+    {
+      "type": "text",
+      "html": "<p>Cet article est originellement paru dans le magazine Tsugi - N°110</p>"
+    },
+    {
+      "type": "button",
+      "url": "https://www.tsugi.fr/rencontre-ecoute-rencontre-the-mover/",
+      "label": "Lire la suite sur Tsugi"
+    }
+  ],
+  "category": "raves",
+  "order": 9,
+  "cover": "the-mover/cover.png"
+}

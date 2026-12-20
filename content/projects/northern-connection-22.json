@@ -1,0 +1,43 @@
+{
+  "title": "Northern Connection 22",
+  "description": "Héritière post-covid du teknival canadien Northtek, la Nothern Connection 22 prend place au Québec pour un weekend de fête dans une mine abandonnée en plein coeur des Laurentides.",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<p>Juillet 2022, avec les sound systems</p><p>-= Abitek Soundsystem / TTK / Tekno Agricole soundsystem / Arkaik / Trackers / Khaos Techniks =-</p>"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "northern-connection-22/001.jpg",
+        "northern-connection-22/002.jpg",
+        "northern-connection-22/003.jpg",
+        "northern-connection-22/004.jpg",
+        "northern-connection-22/005.jpg",
+        "northern-connection-22/006.jpg",
+        "northern-connection-22/007.jpg",
+        "northern-connection-22/008.jpg",
+        "northern-connection-22/009.jpg",
+        "northern-connection-22/010.jpg",
+        "northern-connection-22/011.jpg",
+        "northern-connection-22/012.jpg",
+        "northern-connection-22/013.jpg",
+        "northern-connection-22/014.jpg",
+        "northern-connection-22/015.jpg",
+        "northern-connection-22/016.jpg",
+        "northern-connection-22/017.jpg",
+        "northern-connection-22/018.jpg",
+        "northern-connection-22/019.jpg",
+        "northern-connection-22/020.jpg",
+        "northern-connection-22/021.jpg",
+        "northern-connection-22/022.jpg",
+        "northern-connection-22/023.jpg",
+        "northern-connection-22/024.jpg",
+        "northern-connection-22/025.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 6,
+  "cover": "northern-connection-22/cover.jpg"
+}

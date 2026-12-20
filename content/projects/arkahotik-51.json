@@ -1,0 +1,42 @@
+{
+  "title": "Arkahotik 51",
+  "description": "Pour les 5 ans du Arkaïk SoundSystem, les Khaos Techniks et 51force sont venus prêter main forte pour ériger un gâteau d'anniversaire dans une carrière de sable au coeur du Québec.",
+  "blocks": [
+    {
+      "type": "gallery",
+      "images": [
+        "arkahotik-51/001.jpg",
+        "arkahotik-51/002.jpg",
+        "arkahotik-51/003.jpg",
+        "arkahotik-51/004.jpg",
+        "arkahotik-51/005.jpg",
+        "arkahotik-51/006.jpg",
+        "arkahotik-51/007.jpg",
+        "arkahotik-51/008.jpg",
+        "arkahotik-51/009.jpg",
+        "arkahotik-51/010.jpg",
+        "arkahotik-51/011.jpg",
+        "arkahotik-51/012.jpg",
+        "arkahotik-51/013.jpg",
+        "arkahotik-51/014.jpg",
+        "arkahotik-51/015.jpg",
+        "arkahotik-51/016.jpg",
+        "arkahotik-51/017.jpg",
+        "arkahotik-51/018.jpg",
+        "arkahotik-51/019.jpg",
+        "arkahotik-51/020.jpg",
+        "arkahotik-51/021.jpg",
+        "arkahotik-51/022.jpg",
+        "arkahotik-51/023.jpg",
+        "arkahotik-51/024.jpg",
+        "arkahotik-51/025.jpg",
+        "arkahotik-51/026.jpg",
+        "arkahotik-51/027.jpg",
+        "arkahotik-51/028.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 2,
+  "cover": "arkahotik-51/cover.jpg"
+}

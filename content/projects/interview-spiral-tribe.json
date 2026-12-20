@@ -1,0 +1,22 @@
+{
+  "title": "Interview - Spiral Tribe",
+  "description": "Interview de 69db et Crystal D., après 25 ans de scène underground.",
+  "blocks": [
+    {
+      "type": "video",
+      "src": "https://www.youtube.com/embed/icDihq05TvY",
+      "ratio": 56.25
+    },
+    {
+      "type": "text",
+      "html": "<p>French and English subtitles available.</p>"
+    },
+    {
+      "type": "text",
+      "html": "<p>Interview de 69db et Crystal Distortion, membres de la légendaire Spiral Tribe, fondateurs du mouvement Free Party/Teknival.<br>\n</p>\n\n<p>question/images/montage</p>\n<p>Corentin Kieffer</p>\n<p>prise de son</p>\n<p>Jules Wallet</p></p>\n</p>\n\n              \n              \n              \n              \n          </p>"
+    }
+  ],
+  "category": "raves",
+  "order": 14,
+  "cover": "interview-spiral-tribe/cover.png"
+}

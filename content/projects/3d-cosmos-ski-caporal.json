@@ -1,0 +1,18 @@
+{
+  "title": "3D Cosmos - Ski Caporal",
+  "description": "Motion design video clip. Inspired by psychedelic movement and 60's.",
+  "blocks": [
+    {
+      "type": "video",
+      "src": "https://www.youtube.com/embed/YhnRQRr5kis",
+      "ratio": 56.25
+    },
+    {
+      "type": "text",
+      "html": "<p>Music video inspired by 60's, made for vjing.</p><p>Directed by Kaourantin Le Breton<br>Music by Clément Surcouf</p></p>\n</p>\n\n              \n              \n              \n              \n          </p>"
+    }
+  ],
+  "category": "raves",
+  "order": 17,
+  "cover": "3d-cosmos-ski-caporal/cover.jpg"
+}

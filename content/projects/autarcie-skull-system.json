@@ -1,0 +1,38 @@
+{
+  "title": "Autarcie - Skull System",
+  "description": "Un clip énervé pour la techno sauvage d'Autarcie.",
+  "blocks": [
+    {
+      "type": "video",
+      "src": "https://www.youtube.com/embed/O-RY_80LstM",
+      "ratio": 56.25
+    },
+    {
+      "type": "text",
+      "html": "<p>Clip musical pour Autarcie, compositeur d'une musique techno entre les Bloody Beetroots et Crystal Castles. Influencé par le mouvement free party initié par les Spiral Tribe, le clip du morceau Skull System se veut engagé contre l'industrie de la viande. Dans un monde en ruine, les hommes cherchent leur destin sans savoir qu'il n'est pas différent des cochons menés à l'abattoir.</p><p>Réalisation et montage par Kaourantin Le Breton</p><p>Images par Kaourantin Le Breton, Maxime Croyal, Gwen Ballu et Martin Pierret<br></p>"
+    },
+    {
+      "type": "image",
+      "src": "autarcie-skull-system/001.jpg"
+    },
+    {
+      "type": "image",
+      "src": "autarcie-skull-system/002.jpg"
+    },
+    {
+      "type": "image",
+      "src": "autarcie-skull-system/003.jpg"
+    },
+    {
+      "type": "image",
+      "src": "autarcie-skull-system/004.jpg"
+    },
+    {
+      "type": "image",
+      "src": "autarcie-skull-system/005.jpg"
+    }
+  ],
+  "category": "raves",
+  "order": 12,
+  "cover": "autarcie-skull-system/cover.jpg"
+}

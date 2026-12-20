@@ -1,0 +1,62 @@
+{
+  "title": "Northern Connection 23",
+  "description": "Seconde édition de la réunion des sound systems du Québec et d'Ontario pour une fin de semaine  en Zone d'Autonomie Temporaire.",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<p>Summer 2023, somewhere in QC, Canada.</p><p>-= 51force / Abitek Soundsystem / Dutch Cowboy's sound system / Khaos Techniks / TTK =-</p>"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "northern-connection-23/001.jpg",
+        "northern-connection-23/002.jpg",
+        "northern-connection-23/003.jpg",
+        "northern-connection-23/004.jpg",
+        "northern-connection-23/005.jpg",
+        "northern-connection-23/006.jpg",
+        "northern-connection-23/007.jpg",
+        "northern-connection-23/008.jpg",
+        "northern-connection-23/009.jpg",
+        "northern-connection-23/010.jpg",
+        "northern-connection-23/011.jpg",
+        "northern-connection-23/012.jpg",
+        "northern-connection-23/013.jpg",
+        "northern-connection-23/014.jpg",
+        "northern-connection-23/015.jpg",
+        "northern-connection-23/016.jpg",
+        "northern-connection-23/017.jpg",
+        "northern-connection-23/018.jpg",
+        "northern-connection-23/019.jpg",
+        "northern-connection-23/020.jpg",
+        "northern-connection-23/021.jpg",
+        "northern-connection-23/022.jpg",
+        "northern-connection-23/023.jpg",
+        "northern-connection-23/024.jpg",
+        "northern-connection-23/025.jpg",
+        "northern-connection-23/026.jpg",
+        "northern-connection-23/027.jpg",
+        "northern-connection-23/028.jpg",
+        "northern-connection-23/029.jpg",
+        "northern-connection-23/030.jpg",
+        "northern-connection-23/031.jpg",
+        "northern-connection-23/032.jpg",
+        "northern-connection-23/033.jpg",
+        "northern-connection-23/034.jpg",
+        "northern-connection-23/035.jpg",
+        "northern-connection-23/036.jpg",
+        "northern-connection-23/037.jpg",
+        "northern-connection-23/038.jpg",
+        "northern-connection-23/039.jpg",
+        "northern-connection-23/040.jpg",
+        "northern-connection-23/041.jpg",
+        "northern-connection-23/042.jpg",
+        "northern-connection-23/043.jpg",
+        "northern-connection-23/044.jpg"
+      ]
+    }
+  ],
+  "category": "raves",
+  "order": 3,
+  "cover": "northern-connection-23/cover.jpg"
+}

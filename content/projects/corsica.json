@@ -1,0 +1,38 @@
+{
+  "title": "Corse, Corsica",
+  "description": "long. 9.150431 - lat. 42.305389",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<p>Au sein des eaux azurées de la Méditerranée, surgit un joyau empreint de nostalgie, la Corse. Terre de contrastes saisissants, elle entonne sa perpétuelle mélodie, un écho de chagrins et d'ardentes passions, mêlées aux vents sauvages.</p><p>Sous l'étreinte bienveillante du soleil, s'élèvent les montagnes altières, sentinelles veillant sur des récits ancestraux, gardiennes de secrets profonds. Les rivières murmurantes dessinent leur itinéraire, tissant des liens entre les vallées fertiles et les coins oubliés. Les pins odorants dansent au rythme des brises marines, diffusant une symphonie boisée, teintée d'une douce mélancolie.</p><p>Les criques secrètes convient à la contemplation, où le murmure des vagues caresse les plages de sable doré. Les marins d'autrefois, tels des songes évanescents, narrent leurs voyages au fil des flots, leur nostalgie portée par les vents.</p><p>À la tombée du jour, le ciel s'habille de nuances envoûtantes, mêlant l'or à l'ambre. La lumière danse, caressant les pierres des villages perchés, témoins muets du temps qui s'écoule. Les chants corses, gorgés d'ardeur et de regrets, résonnent à travers les ruelles étroites, éveillant les échos d'un passé vibrant.</p><p>Dans le silence nocturne, les étoiles scintillent, autant de promesses éphémères. La Corse, île de légendes et de mélancolie, grave son empreinte dans le cœur de ceux qui l'admirent, diffusant un parfum doux d'éternité, une invitation à rêver et à se perdre dans ses contrées mélancoliques.</p>"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "corsica/001.jpg",
+        "corsica/002.jpg",
+        "corsica/003.jpg",
+        "corsica/004.jpg",
+        "corsica/005.jpg",
+        "corsica/006.jpg",
+        "corsica/007.jpg",
+        "corsica/008.jpg",
+        "corsica/009.jpg",
+        "corsica/010.jpg",
+        "corsica/011.jpg",
+        "corsica/012.jpg",
+        "corsica/013.jpg",
+        "corsica/014.jpg",
+        "corsica/015.jpg",
+        "corsica/016.jpg",
+        "corsica/017.jpg",
+        "corsica/018.jpg",
+        "corsica/019.jpg",
+        "corsica/020.jpg"
+      ]
+    }
+  ],
+  "category": "travels",
+  "order": 5,
+  "cover": "corsica/cover.jpg"
+}
