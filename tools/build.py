@@ -374,9 +374,17 @@ def video(b, title):
             f'<button type="button" aria-label="Lire la vidéo : {esc(title)}">{poster}<span class="play"></span></button></div></div>')
 
 
+def link_collectives(text):
+    """Relie les noms des collectifs à leur Instagram (texte sans lien existant)."""
+    for name, key in (("Khaos Techniks", "khaos_techniks"), ("Wird Crow", "wird_crow")):
+        if site.get(key):
+            text = re.sub(rf"\b{name}\b", f'<a href="{site[key]}" target="_blank" rel="noopener">{name}</a>', text)
+    return text
+
+
 def project_page(p):
     parts = [f'<header class="project-head"><h1>{esc(p["title"])}</h1>'
-             f'<p class="lede">{esc(p["description"])}</p></header>']
+             f'<p class="lede">{link_collectives(esc(p["description"]))}</p></header>']
     first_img = True
     for b in p["blocks"]:
         t = b["type"]
@@ -416,7 +424,7 @@ def about_page():
     body = f"""<section class="about">
   <figure>{img(a['photo'], '(max-width: 1000px) 100vw, 440px', 'Portrait de ' + AUTHOR, eager=True)}<figcaption>{a['photo_credit']}</figcaption></figure>
   <div class="prose">{a['html']}
-    <div class="crow">{img(a['logo'], '120px', 'Wird Crow')}</div>
+    <a class="crow" href="{site.get('wird_crow', '#')}" target="_blank" rel="noopener" title="Wird Crow sur Instagram">{img(a['logo'], '120px', 'Wird Crow')}</a>
   </div>
 </section>
 

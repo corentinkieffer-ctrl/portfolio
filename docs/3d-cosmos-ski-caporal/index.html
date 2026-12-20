@@ -83,6 +83,8 @@ h1,h2,h3{font-weight:500;line-height:1.2;margin:0}
 .lede{color:#555;font-size:19px;margin:14px 0 0}
 .prose{max-width:720px;margin:0 0 32px}
 .prose p{margin:0 0 1em}
+.prose a{text-underline-offset:3px;text-decoration-thickness:1px}
+.prose a:hover{color:var(--muted)}
 .prose h2{font-size:22px;margin:2em 0 .6em;text-transform:uppercase;letter-spacing:.04em}
 .prose .lead{font-size:22px;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
 .en{color:var(--muted)}
@@ -130,7 +132,7 @@ figure{margin:0}
 .about{display:grid;gap:40px;align-items:start}
 @media (min-width:1000px){.about{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
 .about figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-.crow{width:96px;margin-top:32px}
+.crow{display:block;width:96px;margin-top:32px}
 .contact{scroll-margin-top:90px;display:grid;gap:40px;margin-top:72px;padding-top:48px;border-top:1px solid var(--line);align-items:start}
 @media (min-width:1000px){.contact{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
 .contact h2{font-size:22px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:16px}
