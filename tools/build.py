@@ -199,6 +199,7 @@ def convert(item):
 # ---------------------------------------------------------------- layout
 
 ICON_IG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>'
+ICON_LI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>'
 ICON_YT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3L10 15z"/></svg>'
 
 css = (ASSETS / "site.css").read_text()
@@ -216,7 +217,7 @@ def nav(active):
   <nav id="site-nav" class="site-nav">
     <div class="nav-galleries">{link('/travel', 'travels', 'travels')}{link('/rave', 'raves', 'raves')}</div>
     <div class="nav-pages">{link('/shop', 'prints', 'shop')}{link('/about', 'bio &amp; contact', 'about')}</div>
-    <div class="nav-social"><a href="{site['instagram']}" aria-label="Instagram" rel="noopener">{ICON_IG}</a><a href="{site['youtube']}" aria-label="YouTube" rel="noopener">{ICON_YT}</a></div>
+    <div class="nav-social"><a href="{site['instagram']}" aria-label="Instagram" rel="noopener">{ICON_IG}</a><a href="{site['youtube']}" aria-label="YouTube" rel="noopener">{ICON_YT}</a><a href="{site['linkedin']}" aria-label="LinkedIn" rel="noopener">{ICON_LI}</a></div>
   </nav>
 </header>"""
 
@@ -436,6 +437,7 @@ def about_page():
     <div class="social-btns">
       <a class="btn btn-ghost" href="{site['instagram']}" target="_blank" rel="noopener">{ICON_IG}<span>Instagram</span></a>
       <a class="btn btn-ghost" href="{site['youtube']}" target="_blank" rel="noopener">{ICON_YT}<span>YouTube</span></a>
+      <a class="btn btn-ghost" href="{site['linkedin']}" target="_blank" rel="noopener">{ICON_LI}<span>LinkedIn</span></a>
     </div>
   </div>
   <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"{'' if key else ' data-inactive'}>
