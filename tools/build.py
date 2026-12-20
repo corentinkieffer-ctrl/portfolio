@@ -213,7 +213,7 @@ def nav(active):
         cur = ' aria-current="page"' if key == active else ""
         return f'<a href="{href}"{cur}>{label}</a>'
     return f"""<header class="site-header">
-  <a class="logo" href="/"><span class="logo-name">{esc(site['name'])}</span><span class="logo-sub">{esc(site['surname'])}</span></a>
+  <a class="logo" href="/"><span class="logo-name">{esc(site['name'])}</span><span class="logo-sub">{esc(site['surname'])}</span><span class="logo-uni">{esc(site.get('universe', ''))}</span></a>
   <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav id="site-nav" class="site-nav">
     <div class="nav-galleries">{link('/travel', 'travels', 'travels')}{link('/rave', 'raves', 'raves')}</div>

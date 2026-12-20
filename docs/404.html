@@ -35,6 +35,8 @@ h1,h2,h3{font-weight:500;line-height:1.2;margin:0}
 .logo{text-decoration:none;display:flex;flex-direction:column;align-items:flex-start}
 .logo-name{font-size:26px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;line-height:1}
 .logo-sub{font-size:12px;color:var(--muted);font-weight:500;margin-top:4px}
+.logo-uni{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-top:10px}
+.logo-uni:empty{display:none}
 .menu-toggle{background:none;border:0;width:40px;height:40px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:7px;padding:8px}
 .menu-toggle span{display:block;height:2px;background:var(--ink);transition:transform .2s}
 .menu-toggle[aria-expanded=true] span:first-child{transform:translateY(4.5px) rotate(45deg)}
@@ -184,7 +186,7 @@ figure{margin:0}
 <body>
 <div class="shell">
 <header class="site-header">
-  <a class="logo" href="/"><span class="logo-name">Kaourantin</span><span class="logo-sub">Le Breton</span></a>
+  <a class="logo" href="/"><span class="logo-name">Kaourantin</span><span class="logo-sub">Le Breton</span><span class="logo-uni">Photographie / VJing</span></a>
   <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span></button>
   <nav id="site-nav" class="site-nav">
     <div class="nav-galleries"><a href="/travel">travels</a><a href="/rave">raves</a></div>
