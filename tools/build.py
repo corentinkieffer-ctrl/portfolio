@@ -428,7 +428,10 @@ def about_page():
     body = f"""<section class="about">
   <figure>{img(a['photo'], '(max-width: 1000px) 100vw, 440px', 'Portrait de ' + AUTHOR, eager=True)}<figcaption>{a['photo_credit']}</figcaption></figure>
   <div class="prose">{a['html']}
-    <a class="crow" href="{site.get('wird_crow', '#')}" target="_blank" rel="noopener" title="Wird Crow sur Instagram">{img(a['logo'], '120px', 'Wird Crow')}</a>
+    <div class="crews">
+      <a class="crow" href="{site.get('wird_crow', '#')}" target="_blank" rel="noopener" title="Wird Crow sur Instagram">{img(a['logo'], '120px', 'Wird Crow')}</a>
+      {f'<a class="crow" href="{site.get("khaos_techniks", "#")}" target="_blank" rel="noopener" title="Khaos Techniks sur Instagram">{img(a["logo_khaos"], "120px", "Khaos Techniks")}</a>' if a.get('logo_khaos') else ''}
+    </div>
   </div>
 </section>
 

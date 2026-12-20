@@ -137,7 +137,8 @@ figure{margin:0}
 .about{display:grid;gap:40px;align-items:start}
 @media (min-width:1000px){.about{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
 .about figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-.crow{display:block;width:96px;margin-top:32px}
+.crews{display:flex;gap:20px;align-items:center;margin-top:32px}
+.crow{display:block;width:96px}
 .contact{scroll-margin-top:90px;display:grid;gap:40px;margin-top:72px;padding-top:48px;border-top:1px solid var(--line);align-items:start}
 @media (min-width:1000px){.contact{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
 .contact h2{font-size:22px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:16px}
@@ -195,7 +196,10 @@ figure{margin:0}
 <section class="about">
   <figure><img src="../img/_about/portrait-800.webp" srcset="../img/_about/portrait-400.webp 400w, ../img/_about/portrait-800.webp 800w" sizes="(max-width: 1000px) 100vw, 440px" width="800" height="800" alt="Portrait de Kaourantin Le Breton" fetchpriority="high" decoding="async"><figcaption>Crédit photo / Photo credit : <a href="http://alainamet.fr/fr/accueil.html" target="_blank" rel="noopener">Alain Amet</a></figcaption></figure>
   <div class="prose"><p class="lead">Photographer and VJ</p><p>Originaire de Bretagne, passionné de musique et de documentaire, je trimballe ma caméra un peu partout dans le monde, à la rencontre des lieux et des gens les plus divers.</p><p lang="en" class="en">Originally from Brittany, passionate about music and documentaries, I take my camera all over the world, meeting the most diverse places and people.</p><p>Et quand je suis pas aux quatre coins du globe, je fais des clips et du video mapping, tekno à fond dans les oreilles. Je suis pas mal membre des collectifs <a href="https://www.instagram.com/wird_crow/" target="_blank" rel="noopener">Wird Crow</a> et <a href="https://www.instagram.com/khaos.techniks/" target="_blank" rel="noopener">Khaos Techniks</a> aussi.</p><p lang="en" class="en">And when I'm not all over the world, I make music videos and video mapping, blasting techno. I'm also a member of the <a href="https://www.instagram.com/wird_crow/" target="_blank" rel="noopener">Wird Crow</a> and <a href="https://www.instagram.com/khaos.techniks/" target="_blank" rel="noopener">Khaos Techniks</a> collectives.</p>
-    <a class="crow" href="https://www.instagram.com/wird_crow/" target="_blank" rel="noopener" title="Wird Crow sur Instagram"><img src="../img/_about/about-2-800.webp" srcset="../img/_about/about-2-400.webp 400w, ../img/_about/about-2-800.webp 800w, ../img/_about/about-2-1000.webp 1000w" sizes="120px" width="1000" height="1000" alt="Wird Crow" loading="lazy" decoding="async"></a>
+    <div class="crews">
+      <a class="crow" href="https://www.instagram.com/wird_crow/" target="_blank" rel="noopener" title="Wird Crow sur Instagram"><img src="../img/_about/about-2-800.webp" srcset="../img/_about/about-2-400.webp 400w, ../img/_about/about-2-800.webp 800w, ../img/_about/about-2-1000.webp 1000w" sizes="120px" width="1000" height="1000" alt="Wird Crow" loading="lazy" decoding="async"></a>
+      
+    </div>
   </div>
 </section>
 
@@ -211,16 +215,16 @@ figure{margin:0}
       <a class="btn btn-ghost" href="https://www.behance.net/kaourantinlebreton" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 7h-7V5h7v2zm1.73 10c-.44 1.3-2.03 3-5.11 3-3.08 0-5.57-1.73-5.57-5.69 0-3.92 2.33-5.94 5.48-5.94 3.09 0 4.98 1.79 5.39 4.44.08.51.11 1.19.1 2.14h-8.04c.13 3.21 3.49 3.31 4.6 2.05h3.15zm-7.69-4h4.97c-.1-1.55-1.13-2.22-2.48-2.22-1.48 0-2.29.77-2.49 2.22zM6.17 20.98H0V3.02h6.64c5.23.08 5.33 5.2 2.6 6.6 3.31 1.2 3.42 11.36-3.07 11.36zM3 10h3.43c2.4 0 2.78-3-.3-3H3v3zm3.25 3H3v5h3.2c2.93 0 2.75-5-.05-5z"/></svg><span>Behance</span></a>
     </div>
   </div>
-  <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" data-inactive>
-    <input type="hidden" name="access_key" value="">
+  <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="f41f697a-6fee-42c8-aa67-7e54bf016222">
     <input type="hidden" name="subject" value="Nouveau message depuis kaourantinlebreton.com">
     <input type="hidden" name="from_name" value="Site Kaourantin Le Breton">
     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Nom / Name<input type="text" name="name" required autocomplete="name" maxlength="120"></label>
     <label>E-mail<input type="email" name="email" required autocomplete="email" maxlength="200"></label>
     <label>Message<textarea name="message" rows="7" required maxlength="5000"></textarea></label>
-    <button class="btn" type="submit" disabled>Envoyer / Send</button>
-    <p class="form-status" role="status" aria-live="polite">Le formulaire sera actif très bientôt. En attendant, écrivez-moi sur Instagram. / The form will be live very soon. Meanwhile, message me on Instagram.</p>
+    <button class="btn" type="submit">Envoyer / Send</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
   </form>
 </section>
 </main>
