@@ -26,15 +26,14 @@ Pour le voir en local avant de publier : `python3 -m http.server 8642 --director
 
 ## 1. Mettre le site en ligne (GitHub Pages, gratuit)
 
-1. Crée un compte sur https://github.com (gratuit) et installe **GitHub Desktop** (https://desktop.github.com).
-2. Dans GitHub Desktop : **File → Add Local Repository…**, choisis le dossier `kaourantin-site`. Il propose de le transformer en dépôt (« create a repository ») : accepte.
-3. Fais un premier **Commit to main**, puis **Publish repository**. **Décoche « Keep this code private »** : GitHub Pages est gratuit pour les dépôts publics. Seules les versions web des photos sont envoyées ; le dossier `photos/` reste sur ton ordinateur.
-4. Sur github.com, dans ton dépôt : **Settings → Pages**
+Le site est dans le dépôt public **https://github.com/corentinkieffer-ctrl/portfolio**. Seules les versions web des photos y sont envoyées ; le dossier `photos/` reste sur ton ordinateur.
+
+Réglage à faire une seule fois sur github.com, dans le dépôt : **Settings → Pages**
    - *Source* : **Deploy from a branch**
    - *Branch* : **main**, dossier **/docs** → **Save**
    - *Custom domain* : `kaourantinlebreton.com` → **Save**
 
-Au bout de quelques minutes, le site est visible sur `https://<ton-pseudo>.github.io/kaourantin-site/`. Les liens n'y fonctionnent qu'une fois le domaine branché (étape 2), c'est normal.
+Le site ne s'affiche correctement que sur ton domaine : sur l'adresse provisoire `corentinkieffer-ctrl.github.io/portfolio/`, la mise en page et les photos n'apparaissent pas, c'est normal.
 
 ## 2. Brancher ton domaine OVH
 
@@ -58,7 +57,7 @@ Dans l'espace client OVH : **Web Cloud → Noms de domaine → kaourantinlebreto
 | AAAA | *(vide)* | `2606:50c0:8001::153` |
 | AAAA | *(vide)* | `2606:50c0:8002::153` |
 | AAAA | *(vide)* | `2606:50c0:8003::153` |
-| CNAME | `www` | `<ton-pseudo-github>.github.io.` |
+| CNAME | `www` | `corentinkieffer-ctrl.github.io.` |
 
 Compte entre 1 et 24 h pour que le changement se propage. Retourne ensuite dans **Settings → Pages** sur GitHub et coche **Enforce HTTPS** (le certificat est gratuit et automatique).
 
@@ -92,7 +91,11 @@ Compte entre 1 et 24 h pour que le changement se propage. Retourne ensuite dans 
    - `order` : la position dans la grille (0 = en premier). Pense à décaler les autres si besoin.
    - Types de blocs : `gallery`, `image` (`"src"`), `text` (`"html"`), `video` (`"src"`, adresse d'intégration YouTube : `https://www.youtube.com/embed/XXXX`), `button` (`"url"`, `"label"`).
    - Pour masquer une série sans la supprimer : ajoute `"hidden": true`.
-3. Lance `python3 tools/build.py`, puis dans GitHub Desktop fais **Commit** puis **Push**. Le site est à jour en 1 à 2 minutes.
+3. Lance `python3 tools/build.py`, puis publie (Terminal, dans le dossier du site) :
+   ```bash
+   git add -A && git commit -m "Nouvelle série" && git push
+   ```
+   Le site est à jour en 1 à 2 minutes. (Ou demande-moi de le faire.)
 
 **Ajouter un tirage à vendre**
 1. Mets la photo en ligne sur Fine Art America comme d'habitude.
