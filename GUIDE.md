@@ -9,7 +9,7 @@ Le site est une copie de ton portfolio Adobe (29 séries, 603 photos, textes, vi
 | `photos/` | Tes photos sources, une sous-dossier par série. **Garde-le précieusement.** Il n'est pas envoyé en ligne. |
 | `content/projects/*.json` | Une fiche par série : titre, description, ordre des photos, textes, vidéos. |
 | `content/prints.json` | La liste des tirages en vente, avec leur lien Fine Art America. |
-| `content/site.json` | Ton nom, ta bio, tes liens (Instagram, YouTube, e-mail). |
+| `content/site.json` | Ton nom, ta bio, tes liens (Instagram, YouTube), la clé du formulaire de contact. |
 | `assets/` | Le style (`site.css`), la police Jost et le script de la visionneuse. |
 | `tools/build.py` | Le générateur : transforme tout ça en site web. |
 | `docs/` | **Le site généré**, c'est ce dossier qui est mis en ligne. Ne le modifie pas à la main. |
@@ -65,7 +65,7 @@ Compte entre 1 et 24 h pour que le changement se propage. Retourne ensuite dans 
 
 - [ ] **Vidéo d'Amazonie** : elle est hébergée chez Adobe et disparaîtra avec ton compte. Mets-la sur YouTube (par exemple sur la chaîne Wird Crow), puis dans `content/projects/amazonie.json` remplace l'adresse `https://www-ccv.adobe.io/…` par `https://www.youtube.com/embed/XXXX` (XXXX = l'identifiant après `watch?v=`).
 - [x] ~~Vidéos Vimeo~~ : les 5 vidéos qui étaient sur Vimeo (DuM, Tek Hilarant, Spiral Tribe, Autarcie, 3D Cosmos) pointent maintenant vers la chaîne YouTube Wird Crow. Plus aucun lien vers Vimeo sur le site.
-- [ ] **E-mail de contact** : renseigne `"email"` dans `content/site.json` pour afficher un bouton « m'écrire » sur la page bio & contact. Le formulaire Adobe ne peut pas être conservé ; pour l'instant, la page renvoie vers Instagram.
+- [ ] **Formulaire de contact** : les messages passent par le service gratuit **Web3Forms** et arrivent dans ta boîte Gmail. Ton adresse n'apparaît jamais sur le site. Pour l'activer, va sur https://web3forms.com, saisis ton adresse Gmail dans « Create your Access Key » et tu reçois une clé par e-mail. Colle-la dans `"contact_form_key"` (`content/site.json`), puis régénère le site. La formule gratuite permet 250 messages par mois.
 - [ ] Vérifie que le nouveau site répond bien sur kaourantinlebreton.com **avant** de résilier.
 - [ ] Une fois Adobe résilié, tes photos restent dans `photos/`. Fais-en une sauvegarde (disque externe, iCloud…).
 

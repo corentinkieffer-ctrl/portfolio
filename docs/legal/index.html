@@ -130,7 +130,24 @@ figure{margin:0}
 .about{display:grid;gap:40px;align-items:start}
 @media (min-width:1000px){.about{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
 .about figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-.crow{width:120px;margin-top:40px}
+.crow{width:96px;margin-top:32px}
+.contact{scroll-margin-top:90px;display:grid;gap:40px;margin-top:72px;padding-top:48px;border-top:1px solid var(--line);align-items:start}
+@media (min-width:1000px){.contact{grid-template-columns:minmax(0,440px) minmax(0,1fr)}}
+.contact h2{font-size:22px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:16px}
+.contact-intro p{margin:0 0 1em}
+.social-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.social-btns svg{width:18px;height:18px;flex:none}
+.contact-form{display:grid;gap:18px;max-width:640px}
+.contact-form label{display:grid;gap:6px;font-size:13px;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+.contact-form input,.contact-form textarea{font:inherit;font-size:16px;text-transform:none;letter-spacing:0;padding:12px 14px;border:1px solid #cfcfcf;border-radius:0;background:#fff;color:var(--ink);width:100%}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--ink);outline-offset:-1px;border-color:var(--ink)}
+.contact-form textarea{resize:vertical;min-height:150px}
+.contact-form .btn{justify-self:start;cursor:pointer}
+.contact-form .btn:disabled{opacity:.45;cursor:not-allowed}
+.contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-status{margin:0;font-size:15px;min-height:1.5em}
+.form-status.ok{color:#2d6a3e}
+.form-status.err{color:#a33}
 .legal h2{font-size:18px;margin-top:2.2em}
 .legal hr{border:0;border-top:1px solid var(--line);margin:3em 0 1em}
 .site-footer a:hover{color:var(--ink)}
@@ -153,7 +170,7 @@ figure{margin:0}
 .lb .lb-count{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#aaa;font-size:13px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-<script src="../assets/site.js?v=e1063446" defer></script>
+<script src="../assets/site.js?v=0647657d" defer></script>
 
 </head>
 <body>
@@ -191,7 +208,7 @@ figure{margin:0}
 <p>Si vous constatez l'utilisation d'une de mes images sans autorisation, merci de me le signaler via la <a href="../about">page contact</a>.</p>
 
 <h2>Données personnelles et cookies</h2>
-<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. Les vidéos YouTube ne sont chargées que lorsque vous cliquez dessus, en mode « confidentialité renforcée » (youtube-nocookie.com) ; YouTube applique alors sa propre politique de confidentialité. Les liens « Commander un tirage » mènent vers Fine Art America, qui gère les commandes et les données associées.</p>
+<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. Les messages envoyés via le formulaire de contact sont transmis par le service Web3Forms à la boîte mail de l'auteur, uniquement pour y répondre ; ils ne sont ni conservés sur ce site ni utilisés à d'autres fins. Les vidéos YouTube ne sont chargées que lorsque vous cliquez dessus, en mode « confidentialité renforcée » (youtube-nocookie.com) ; YouTube applique alors sa propre politique de confidentialité. Les liens « Commander un tirage » mènent vers Fine Art America, qui gère les commandes et les données associées.</p>
 
 <hr>
 <div lang="en" class="en">

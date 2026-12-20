@@ -409,21 +409,40 @@ def project_page(p):
 
 def about_page():
     a = site["about"]
-    contact = []
-    if site.get("email"):
-        contact.append(f'<a class="btn" href="mailto:{esc(site["email"])}">{esc(site["email"])}</a>')
-    contact.append(f'<a class="btn btn-ghost" href="{site["instagram"]}" rel="noopener">Instagram</a>')
-    body = f"""<div class="about">
-  <figure>{img(a['photo'], '(max-width: 900px) 100vw, 480px', 'Portrait de ' + site['name'] + ' ' + site['surname'], eager=True)}<figcaption>{a['photo_credit']}</figcaption></figure>
+    key = site.get("contact_form_key", "")
+    if not key:
+        warnings.append("Formulaire de contact inactif : renseigne \"contact_form_key\" (Web3Forms) dans content/site.json")
+    status = "" if key else "Le formulaire sera actif très bientôt. En attendant, écrivez-moi sur Instagram."
+    body = f"""<section class="about">
+  <figure>{img(a['photo'], '(max-width: 1000px) 100vw, 440px', 'Portrait de ' + AUTHOR, eager=True)}<figcaption>{a['photo_credit']}</figcaption></figure>
   <div class="prose">{a['html']}
-    <h2>Contact</h2>
-    <p>Une question, un projet, un problème avec une commande ? Écrivez-moi.</p>
-    <p lang="en" class="en">A question, a project, an issue with an order? Get in touch.</p>
-    <p class="btn-row">{''.join(contact)}</p>
-    <div class="crow">{img(a['logo'], '200px', 'Wird Crow')}</div>
+    <div class="crow">{img(a['logo'], '120px', 'Wird Crow')}</div>
   </div>
-</div>"""
-    page("/about", "bio & contact", body, "about", "Photographer and VJ originaire de Bretagne.")
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-intro">
+    <h2>Contact</h2>
+    <p>Une question, un projet, une demande de licence ou un souci avec une commande ? Écrivez-moi, je réponds rapidement.</p>
+    <p lang="en" class="en">A question, a project, a licensing request or an issue with an order? Drop me a line.</p>
+    <div class="social-btns">
+      <a class="btn btn-ghost" href="{site['instagram']}" target="_blank" rel="noopener">{ICON_IG}<span>Instagram</span></a>
+      <a class="btn btn-ghost" href="{site['youtube']}" target="_blank" rel="noopener">{ICON_YT}<span>YouTube</span></a>
+    </div>
+  </div>
+  <form class="contact-form" action="https://api.web3forms.com/submit" method="POST"{'' if key else ' data-inactive'}>
+    <input type="hidden" name="access_key" value="{esc(key)}">
+    <input type="hidden" name="subject" value="Nouveau message depuis kaourantinlebreton.com">
+    <input type="hidden" name="from_name" value="Site {esc(AUTHOR)}">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Nom / Name<input type="text" name="name" required autocomplete="name" maxlength="120"></label>
+    <label>E-mail<input type="email" name="email" required autocomplete="email" maxlength="200"></label>
+    <label>Message<textarea name="message" rows="7" required maxlength="5000"></textarea></label>
+    <button class="btn" type="submit"{'' if key else ' disabled'}>Envoyer / Send</button>
+    <p class="form-status" role="status" aria-live="polite">{status}</p>
+  </form>
+</section>"""
+    page("/about", "bio & contact", body, "about", "Photographer and VJ originaire de Bretagne. Contact, licences et commandes.")
 
 
 def legal_page():
@@ -455,7 +474,7 @@ def legal_page():
 <p>Si vous constatez l'utilisation d'une de mes images sans autorisation, merci de me le signaler via la <a href="/about">page contact</a>.</p>
 
 <h2>Données personnelles et cookies</h2>
-<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. Les vidéos YouTube ne sont chargées que lorsque vous cliquez dessus, en mode « confidentialité renforcée » (youtube-nocookie.com) ; YouTube applique alors sa propre politique de confidentialité. Les liens « Commander un tirage » mènent vers Fine Art America, qui gère les commandes et les données associées.</p>
+<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. Les messages envoyés via le formulaire de contact sont transmis par le service Web3Forms à la boîte mail de l'auteur, uniquement pour y répondre ; ils ne sont ni conservés sur ce site ni utilisés à d'autres fins. Les vidéos YouTube ne sont chargées que lorsque vous cliquez dessus, en mode « confidentialité renforcée » (youtube-nocookie.com) ; YouTube applique alors sa propre politique de confidentialité. Les liens « Commander un tirage » mènent vers Fine Art America, qui gère les commandes et les données associées.</p>
 
 <hr>
 <div lang="en" class="en">

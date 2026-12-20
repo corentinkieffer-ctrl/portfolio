@@ -32,6 +32,32 @@
     if (e.target.tagName === 'IMG') e.preventDefault();
   });
 
+  // Formulaire de contact (envoi sans quitter la page)
+  var form = document.querySelector('.contact-form');
+  if (form && !form.hasAttribute('data-inactive')) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var status = form.querySelector('.form-status');
+      var btn = form.querySelector('button');
+      btn.disabled = true;
+      status.className = 'form-status';
+      status.textContent = 'Envoi en cours…';
+      fetch(form.action, {method: 'POST', headers: {'Accept': 'application/json'}, body: new FormData(form)})
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data.success) throw new Error(data.message || 'error');
+          form.reset();
+          status.className = 'form-status ok';
+          status.textContent = 'Merci ! Votre message est bien parti. / Thanks, your message has been sent.';
+        })
+        .catch(function () {
+          status.className = 'form-status err';
+          status.textContent = "L'envoi a échoué. Réessayez, ou écrivez-moi sur Instagram. / Sending failed, please try again.";
+        })
+        .then(function () { btn.disabled = false; });
+    });
+  }
+
   // Visionneuse
   var links = Array.prototype.slice.call(document.querySelectorAll('a[data-lb]'));
   if (!links.length) return;
