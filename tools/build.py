@@ -221,6 +221,15 @@ def nav(active):
 </header>"""
 
 
+def relativize(doc, depth):
+    """Liens relatifs : le site marche à la racine du domaine comme dans un sous-dossier
+    (adresse de test GitHub ...github.io/portfolio/) ou ouvert en local."""
+    prefix = "../" * depth or "./"
+    doc = re.sub(r'((?:href|src|srcset|data-srcset)=")/(?!/)', lambda m: m.group(1) + prefix, doc)
+    doc = doc.replace(", /img/", f", {prefix}img/").replace("url(/assets/", f"url({prefix}assets/")
+    return doc
+
+
 def page(path, title, body, active="", description="", og_image=""):
     full_title = f"{site['name']} {site['surname']}" + (f" - {title}" if title else "")
     description = description or f"{site['name']} {site['surname']}, photographer and VJ."
@@ -270,6 +279,8 @@ def page(path, title, body, active="", description="", og_image=""):
 </body>
 </html>
 """
+    if path != "/404":
+        doc = relativize(doc, 0 if path == "/" else path.strip("/").count("/") + 1)
     dest = OUT / path.strip("/") / "index.html" if path != "/404" else OUT / "404.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(doc)
@@ -496,7 +507,11 @@ def main():
     shutil.copytree(ASSETS / "static", OUT, dirs_exist_ok=True)
     shutil.rmtree(OUT / "assets" / "static", ignore_errors=True)
     (OUT / "_headers").unlink(missing_ok=True)
-    (OUT / "CNAME").write_text(site["url"].split("://")[1] + "\n")
+    cname = OUT / "CNAME"
+    if site.get("domain_live"):
+        cname.write_text(site["url"].split("://")[1] + "\n")
+    else:
+        cname.unlink(missing_ok=True)  # phase de test sur l'adresse github.io
     urls = "\n".join(f"  <url><loc>{site['url']}{'' if u == '/' else u}</loc></url>" for u in sitemap)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n')
 
