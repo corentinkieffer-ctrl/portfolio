@@ -309,7 +309,7 @@ def print_card(pr):
     return f"""<article class="print">
   <a href="{pr['url']}" target="_blank" rel="noopener" class="print-img">{img(pr['image'], '(max-width: 600px) 100vw, (max-width: 1200px) 50vw, 400px', pr['title'])}</a>
   <h3>{esc(pr['title'])}</h3><p class="place">{esc(pr['place'])}</p>
-  <a class="btn" href="{pr['url']}" target="_blank" rel="noopener">Commander un tirage <span class="en">/ Order a print</span> <span aria-hidden="true">↗</span></a>
+  <a class="btn" href="{pr['url']}" target="_blank" rel="noopener">{btn_label("Commander un tirage", "Order a print")} <span aria-hidden="true">↗</span></a>
 </article>"""
 
 
@@ -384,6 +384,14 @@ def link_collectives(text):
     return text
 
 
+def btn_label(fr, en=""):
+    """Libellé de bouton : français sur une ligne, anglais en dessous."""
+    if not en and " / " in fr:
+        fr, en = fr.split(" / ", 1)
+    sub = f'<span class="btn-en" lang="en">{esc(en)}</span>' if en else ""
+    return f'<span class="btn-txt"><span>{esc(fr)}</span>{sub}</span>'
+
+
 def project_page(p):
     parts = [f'<header class="project-head"><h1>{esc(p["title"])}</h1>'
              f'<p class="lede">{link_collectives(esc(p["description"]))}</p>'
@@ -403,7 +411,7 @@ def project_page(p):
         elif t == "text":
             parts.append(f'<div class="prose">{b["html"]}</div>')
         elif t == "button":
-            parts.append(f'<p class="btn-row"><a class="btn" href="{esc(b["url"])}" target="_blank" rel="noopener">{esc(b["label"])} <span aria-hidden="true">↗</span></a></p>')
+            parts.append(f'<p class="btn-row"><a class="btn" href="{esc(b["url"])}" target="_blank" rel="noopener">{btn_label(b["label"])} <span aria-hidden="true">↗</span></a></p>')
         elif t == "video":
             parts.append(video(b, p["title"]))
     related = [pr for pr in prints if pr.get("series") == p["slug"]]
